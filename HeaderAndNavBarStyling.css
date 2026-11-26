@@ -1,0 +1,64 @@
+@keyframes colorChanging {
+  0% { color: #4965cc; }
+  50% { color: #182763; }
+  100% { color: #4965cc; }
+}
+
+body {
+  font-family: Helvetica;
+  margin: 0px;
+}
+
+#titleText {
+  animation: colorChanging 1s infinite;
+  font-weight: bold;
+  font-size: 35px;
+}
+#titleDiv {
+  padding: 5px;
+
+  background: #E6E6E6;
+  text-align: center;
+}
+
+/* All this code dictates the NavBar*/
+
+/*This controls the entire nav bar*/
+#navBar {
+  text-align: left;
+  background-color: #93a0cf;
+
+  display: flex;
+  flex-direction: row;
+}
+
+/*This controls each URL in the nav bar*/
+/*In the code, the <div> is inside the <a>*/
+.navBarDiv {
+  padding-top: 12px;
+  width: 250px;
+  height: 30px;
+  text-align: center;
+  
+  color: white;
+  margin: 5px;
+  border-radius: 15px;
+}
+.navBarDiv:hover {
+  background-color: #7e8dc4;
+}
+
+.navBarLink {
+  text-decoration: none;
+  color: white;
+}
+
+/*this code applies to the nav bar item that's selected
+For example, if you're in the page titled "JS projects", then this code applies
+to the element that says "JS projects"*/
+#selectedLink {
+  background-color: #7e8dc4;
+}
+
+
+

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--metadata 221,72,20-->
+    <title>Samuel's website</title>
+    <link rel="icon" type="image/png" href="hammerSickle.png">
+    
+    <link rel="stylesheet" href="HeaderAndNavBarStyling.css">
+    
+    <style> 
+      #mainBody {
+        margin: 5px;
+        border-style: solid;
+        padding: 10px;
+      }
+
+      #footer {
+        background: #1A2944;
+        margin-top: 30px;
+        padding: 10px;
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <div id="titleDiv">
+      <h3 id="titleText">Samuel's Personal Website</h3>
+      <p>Here is my website; feel free to the programs I've created.</p>
+    </div>
+    
+    <div id="navBar">
+      <a href="index.html" class="navBarLink"> <div class="navBarDiv">Home</div> </a>
+      <a href="snake.html" class="navBarLink"> <div class="navBarDiv">Snake Game</div> </a>
+      <a href="kinematicsSimulator.html" class="navBarLink"> <div class="navBarDiv">Physics Simulator</div> </a>
+      <div class="navBarDiv" id="selectedLink">3D Renderer</div>
+    </div>
+      
+    <div id="mainBody">
+      <canvas id="screen" width="500" height="500" style="background-color: #f0f0f0;"></canvas>
+      <br>
+      <button onclick="cannabonga()">Rotate</button>
+      <button onclick="cannabonga2()">Rotate</button>
+      <script src="renderer.js"></script>
+    </div>
+    
+    <div id="footer">
+      Last edited on September 2026.
+    </div>
+  
+  </body>
+</html>

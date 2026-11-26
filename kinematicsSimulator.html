@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--metadata 221,72,20-->
+    <title>Samuel's website</title>
+    <link rel="icon" type="image/png" href="hammerSickle.png">
+    
+    <link rel="stylesheet" href="HeaderAndNavBarStyling.css">
+    
+    <style> 
+      #mainBody {
+        display: flex;
+        flex-direction: row;
+        margin: 5px;
+        border-style: solid;
+        padding: 10px;
+      }
+
+      #footer {
+        background: #1A2944;
+        margin-top: 30px;
+        padding: 10px;
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <div id="titleDiv">
+      <h3 id="titleText">Samuel's Personal Website</h3>
+      <p>Here is my website; feel free to the programs I've created.</p>
+    </div>
+    
+    <div id="navBar">
+      <a href="index.html" class="navBarLink"> <div class="navBarDiv">Home</div> </a>
+      <a href="snake.html" class="navBarLink"> <div class="navBarDiv">Snake Game</div> </a>
+      <div class="navBarDiv" id="selectedLink">Physics Simulator</div>
+      <a href="renderer.html" class="navBarLink"> <div class="navBarDiv">3D Renderer</div> </a>
+    </div>
+      
+    <div id="mainBody">
+      <div id="rightSection">
+        <canvas id="physicsSim" width="500" height="500" style="background-color: #f0f0f0;"></canvas>
+        <br>
+        <button onclick="startSimulation()">Start</button>
+        <button onclick="reset()">Reset</button>
+        <br>
+        Red Circle: (x velocity) (y velocity) (mass)
+        <br>
+        <input type="range" min="0" max="30" value="19" class="slider" id="velocitySelector1x">
+        <input type="range" min="0" max="30" value="15" class="slider" id="velocitySelector1y">
+        <input type="range" min="1" max="20" value="5" class="slider" id="massSelector1">
+        <br>
+        Blue Circle: (direction) (velocity) (mass)
+        <br>
+        <input type="range" min="0" max="30" value="11" class="slider" id="velocitySelector2x">
+        <input type="range" min="0" max="30" value="15" class="slider" id="velocitySelector2y">
+        <input type="range" min="1" max="20" value="5" class="slider" id="massSelector2">
+      </div>
+      <br>
+    </div>
+    
+    <div id="footer">
+      Last edited on September 2026.
+    </div>
+
+    <script src="kinematicsCalculations.js"></script>
+    <script src="kinematicsInterface.js"></script>
+  
+  </body>
+</html>

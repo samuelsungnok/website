@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--metadata 221,72,20-->
+    <title>Samuel's website</title>
+    <link rel="icon" type="image/png" href="hammerSickle.png">
+    
+    <link rel="stylesheet" href="HeaderAndNavBarStyling.css">
+
+    <style>
+      button {
+        border-style: outset;
+        padding: 10px;
+        border-width: 5px;
+        text-decoration: none;
+        color: black;
+        background: lightgray;
+      }
+      button:active{
+        border-style: inset;
+        background: #c3c3c3;
+      }
+
+      #mainBody {
+        display: flex;
+        flex-direction: row;
+        padding: 10px;
+        padding-left: 50px;
+        padding-right: 50px;
+      }
+      #rightSection {
+        margin-top: 5px;
+        margin-left: 5px;
+        width: 70%;
+        border-style: solid;
+        padding: 10px;
+        padding-top: 0px;
+      }
+      #leftSideBar {
+        margin-top: 5px;
+        margin-right: 5px;
+        width: 26%;
+        border-style: solid;
+        padding: 10px;
+        padding-top: 0px;
+      }
+    </style>
+    
+    <script>
+      var neonDisplaying = false;
+      function changeText() {
+        if (neonDisplaying) {
+          document.getElementById("favElement").innerText = "Favorite element:";
+          neonDisplaying = false;
+        } else {
+          document.getElementById("favElement").innerText = "Favorite element: Neon";
+          neonDisplaying = true;
+        }        
+      }
+    </script>
+
+  </head>
+
+  <body>
+    <div id="titleDiv">
+      <h3 id="titleText">Samuel's Personal Website</h3>
+      <p>Here is my website; feel free to explore.</p>
+    </div>
+    
+    <div id="navBar">
+      <div class="navBarDiv" id="selectedLink">Home</div>
+      <a href="snake.html" class="navBarLink"> <div class="navBarDiv">Snake Game</div> </a>
+      <a href="kinematicsSimulator.html" class="navBarLink"> <div class="navBarDiv">Physics Simulator</div> </a>
+      <a href="renderer.html" class="navBarLink"> <div class="navBarDiv">3D Renderer</div> </a>
+    </div>
+      
+    <div id="mainBody">
+      <div id="leftSideBar">
+        <p>Hi, my name is Samuel Lee, and I'm in university. Wish me luck. The only social media I use is Reddit.</p>
+      </div>
+      <div id="rightSection">
+        <p>I'm interested in chemistry, physics, and astronomy.</p>
+        <p>Feel free to click on the navigation bar to explore projects that I've made. Making the physics simulator was quite difficult, despite the concept being simple. I had to use vector mathematics, then some physics equations. Implementing the equations to make the collisions work with different masses was time consuming.</p>
+        <p>The snake game was easy to make, so it makes sense why they put a snake game on early phones. It's because the code is very simple, so it's easy to run on the limited hardware and low display resolutions.</p>
+        <p id="favElement">Favorite element:</p>
+        <button onclick="changeText()">Push</button>
+      </div>
+    </div>
+    
+    <div id="footer">
+    
+    </div>
+
+  </body>
+</html>
+
+
+
+
+
+
+

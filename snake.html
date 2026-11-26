@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Samuel's website</title>
+    <link rel="icon" type="image/png" href="hammerSickle.png">
+    
+    <link rel="stylesheet" href="HeaderAndNavBarStyling.css">
+    
+    <style> 
+      #mainBody {
+        margin: 5px;
+        border-style: solid;
+        padding: 10px;
+      }
+
+      #footer {
+        background: #1A2944;
+        margin-top: 30px;
+        padding: 10px;
+        color: white;
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <div id="titleDiv">
+      <h3 id="titleText">Samuel's Personal Website</h3>
+      <p>Here is my website; feel free to the programs I've created.</p>
+    </div>
+    
+    <div id="navBar">
+      <a href="index.html" class="navBarLink"> <div class="navBarDiv">Home</div> </a>
+      <div class="navBarDiv" id="selectedLink">Snake Game</div>
+      <a href="kinematicsSimulator.html" class="navBarLink"> <div class="navBarDiv">Physics Simulator</div> </a>
+      <a href="renderer.html" class="navBarLink"> <div class="navBarDiv">3D Renderer</div> </a>
+    </div>
+      
+    <div id="mainBody">
+      <p id="scoreboard">Difficulty: N, Length: N</p>
+      <br>
+      <canvas id="gameDisplay" width="500" height="500" style="background-color: #f0f0f0;"></canvas>
+      <br>
+      <button onclick="start(1)">Start</button>
+      <button onclick="start(2)">Start (Hard)</button>
+    </div>
+    
+    <div id="footer">
+      Last edited on September 2026.
+    </div>
+    
+    <script src="snakeGame.js"></script>
+  </body>
+</html>
+
+
+
