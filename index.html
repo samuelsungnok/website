@@ -46,19 +46,6 @@
         padding-top: 0px;
       }
     </style>
-    
-    <script>
-      var neonDisplaying = false;
-      function changeText() {
-        if (neonDisplaying) {
-          document.getElementById("favElement").innerText = "Favorite element:";
-          neonDisplaying = false;
-        } else {
-          document.getElementById("favElement").innerText = "Favorite element: Neon";
-          neonDisplaying = true;
-        }        
-      }
-    </script>
 
   </head>
 
@@ -77,14 +64,13 @@
       
     <div id="mainBody">
       <div id="leftSideBar">
-        <p>Hi, my name is Samuel Lee, and I'm in university. Wish me luck. The only social media I use is Reddit.</p>
+        <p>Hi, my name is Samuel Lee, and I'm a second year university student, at the University of Waterloo, in the Facultiy of Mathematics.</p>
       </div>
       <div id="rightSection">
-        <p>I'm interested in chemistry, physics, and astronomy.</p>
+        <p>I'm interested in chemistry, physics, and astronomy. All branches of science.</p>
         <p>Feel free to click on the navigation bar to explore projects that I've made. Making the physics simulator was quite difficult, despite the concept being simple. I had to use vector mathematics, then some physics equations. Implementing the equations to make the collisions work with different masses was time consuming.</p>
+        <p>To implement the rotate function in the 3D renderer, I had to use a rotation matrix, so it did involve a some linear algebra.</p>
         <p>The snake game was easy to make, so it makes sense why they put a snake game on early phones. It's because the code is very simple, so it's easy to run on the limited hardware and low display resolutions.</p>
-        <p id="favElement">Favorite element:</p>
-        <button onclick="changeText()">Push</button>
       </div>
     </div>
     
