@@ -21,43 +21,44 @@ body {
   text-align: center;
 }
 
-/* All this code dictates the NavBar*/
-
-/*This controls the entire nav bar*/
+/* This is for the navbar styling */
 #navBar {
   text-align: left;
   background-color: #93a0cf;
 
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 5px;
 }
 
 /*This controls each URL in the nav bar*/
-/*In the code, the <div> is inside the <a>*/
-.navBarDiv {
-  padding-top: 12px;
-  width: 250px;
-  height: 30px;
-  text-align: center;
-  
-  color: white;
-  margin: 5px;
-  border-radius: 15px;
-}
-.navBarDiv:hover {
-  background-color: #7e8dc4;
-}
-
 .navBarLink {
+  flex: 1 1 150px;
+  max-width: 250px;
+  margin: 5px;
+  padding: 12px 8px;
+  
+  text-align: center;
   text-decoration: none;
   color: white;
+  border-radius: 15px;
 }
 
-/*this code applies to the nav bar item that's selected
-For example, if you're in the page titled "JS projects", then this code applies
-to the element that says "JS projects"*/
+.navBarLink:hover {
+  background-color: #7e8dc4;
+}
 #selectedLink {
   background-color: #7e8dc4;
+}
+
+/* this changes the screen if it shrinks */
+@media (max-width: 600px) {
+  #navBar {
+    flex-direction: column;
+  }
+  .navBarLink {
+    max-width: none;
+  }
 }
 
 
