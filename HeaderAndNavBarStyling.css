@@ -58,6 +58,15 @@ body {
   }
   .navBarLink {
     max-width: none;
+    height: 30px;@media (max-width: 600px) {
+  #navBar {
+    flex-direction: column;
+  }
+  .navBarLink {
+    max-width: none;
+    max-height: 30px;
+  }
+}
   }
 }
 
