@@ -263,10 +263,10 @@ function playerMove(component, amount) {
   drawCube();
 }
 
-function cannabonga() {
+function rotateRight() {
   rotateObject(-3, 2, 0);
 }
-function cannabonga2() {
+function rotateLeft() {
   rotateObject(3, 2, 0);
 }
 
