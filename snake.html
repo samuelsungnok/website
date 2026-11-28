@@ -12,6 +12,26 @@
         border-style: solid;
         padding: 10px;
       }
+      
+      #upButton {
+        height: 50px;
+        width: 50px;
+        margin-left: 50px;
+      }
+      #downButton {
+        height: 50px;
+        width: 50px;
+        margin-left: 50px;
+      }
+      #leftButton {
+        height: 50px;
+        width: 50px;
+        margin-right: 50px;
+      }
+      #rightButton {
+        height: 50px;
+        width: 50px;
+      }
     </style>
   </head>
 
@@ -36,6 +56,15 @@
       <br>
       <button onclick="start(1)">Start</button>
       <button onclick="start(2)">Start (Hard)</button>
+      Use direction buttons for mobile
+      <br>
+      <br>
+      <button id="upButton" onclick="move(0)">UP</button>
+      <br>
+      <button id="leftButton" onclick="move(1)">LEFT</button>
+      <button id="rightButton" onclick="move(2)">RIGHT</button>
+      <br>
+      <button id="downButton" onclick="move(3)">DOWN</button>
     </div>
     
     <div id="footer">
