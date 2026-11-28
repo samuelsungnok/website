@@ -157,5 +157,14 @@ window.addEventListener('keydown', (event) => {
 } );
 
 
-
-
+function move(parameter) {
+  if (parameter == 0) {
+    if (direction != 2) { direction = 0; }
+  } else if (parameter == 2) {
+    if (direction != 3) { direction = 1; }
+  } else if (parameter == 3) {
+    if (direction != 0) { direction = 2; }
+  } else if (parameter == 1) {
+    if (direction != 1) { direction = 3; }
+  }
+}
