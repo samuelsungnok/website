@@ -12,25 +12,33 @@
         border-style: solid;
         padding: 10px;
       }
-      
+      #gameDisplay {
+        max-width: 100%;
+        height: auto;
+      }
+
+      .gameButton {
+        height: 30px;
+        width: 100px;
+      }
       #upButton {
-        height: 50px;
-        width: 50px;
-        margin-left: 50px;
+        height: 70px;
+        width: 70px;
+        margin-left: 70px;
       }
       #downButton {
-        height: 50px;
-        width: 50px;
-        margin-left: 50px;
+        height: 70px;
+        width: 70px;
+        margin-left: 70px;
       }
       #leftButton {
-        height: 50px;
-        width: 50px;
-        margin-right: 50px;
+        height: 70px;
+        width: 70px;
+        margin-right: 70px;
       }
       #rightButton {
-        height: 50px;
-        width: 50px;
+        height: 70px;
+        width: 70px;
       }
     </style>
   </head>
@@ -54,9 +62,9 @@
       <br>
       <canvas id="gameDisplay" width="500" height="500" style="background-color: #f0f0f0;"></canvas>
       <br>
-      <button onclick="start(1)">Start</button>
-      <button onclick="start(2)">Start (Hard)</button>
-      Use direction buttons for mobile
+      <button onclick="start(1)" class="gameButton">Start</button>
+      <button onclick="start(2)" class="gameButton">Start (Hard)</button>
+      Use wasd to move, or use the buttons for mobile.
       <br>
       <br>
       <button id="upButton" onclick="move(0)">UP</button>
