@@ -18,67 +18,38 @@
         height: auto;
       }
       
-      button {
-        height: 40px;
-        width: 100px;
+      #buttonDivMaster {
+        display: flex;
+        flex-direction: row;
       }
-      .upButton {
+      .buttonDiv {
+        border: solid;
+        padding: 5px;
+        margin-right: 10px;
+      }
+      
+      .directionButton {
         height: 50px;
         width: 50px;
         font-size: 12px;
       }
-      .fowardButton {
+      .directionButtonRightMargin {
         height: 50px;
         width: 50px;
+        font-size: 12px;
+        margin-right: 50px;
+      }
+      .directionButtonLeftMargin {
+        height: 50px;
+        width: 50px;
+        font-size: 12px;
+        margin-left: 50px;
+      }
+      
+      #fowardButton {
         font-size: 8px;
-        margin-right: 50px;
       }
-      .cameraUp {
-        height: 50px;
-        width: 50px;
-        font-size: 8px;
-        margin-left: 50px;
-      }
-      .leftButton {
-        height: 50px;
-        width: 50px;
-        margin-right: 50px;
-        font-size: 12px;
-      }
-      .rightButton {
-        height: 50px;
-        width: 50px;
-        font-size: 12px;
-      }
-      .cameraLeft {
-        height: 50px;
-        width: 50px;
-        margin-left: 50px;
-        font-size: 6px;
-      }
-      .cameraRight {
-        height: 50px;
-        width: 50px;
-        font-size: 6px;
-      }
-
-      .downButton {
-        height: 50px;
-        width: 50px;
-        font-size: 12px;
-      }
-      .backwardButton {
-        height: 50px;
-        width: 50px;
-        margin-right: 50px;
-        font-size: 12px;
-      }
-      .cameraDown {
-        height: 50px;
-        width: 50px;
-        margin-left: 50px;
-        font-size: 6px;
-      }
+      
     </style>
   </head>
 
@@ -109,18 +80,30 @@
       <button onclick="rotateObject(3, 1, 2)">Rotate Down</button>
       <br>
       <br>
-      <button class="upButton" onclick="playerMove(1, -10)">UP</button>
-      <button class="fowardButton" onclick="playerMove(2, -10)">FOWARD</button>
-      <button class="cameraUp" onclick="rotatePoints(1, -2)">Cam UP</button>
-      <br>
-      <button class="leftButton" onclick="playerMove(0, 10)">LEFT</button>
-      <button class="rightButton" onclick="playerMove(0, -10)">RIGHT</button>
-      <button class="cameraRight" onclick="rotatePoints(0, -2)">Cam RIGHT</button>
-      <button class="cameraLeft" onclick="rotatePoints(0, 2)">Cam LEFT</button>
-      <br>
-      <button class="downButton" onclick="playerMove(1, 10)">DOWN</button>
-      <button class="backwardButton" onclick="playerMove(2, 10)">BACK</button>
-      <button class="cameraDown" onclick="rotatePoints(1, 2)">Cam DOWN</button>
+
+      <div id="buttonDivMaster">
+        <div class="buttonDiv">
+          Movement controls:<br>
+          <button class="directionButton" onclick="playerMove(1, -10)">UP</button>
+          <button class="directionButton" id="fowardButton" onclick="playerMove(2, -10)">FOWARD</button>
+          <br>
+          <button class="directionButtonRightMargin" onclick="playerMove(0, 10)">LEFT</button>
+          <button class="directionButton" onclick="playerMove(0, -10)">RIGHT</button>
+          <br>
+          <button class="directionButton" onclick="playerMove(1, 10)">DOWN</button>
+          <button class="directionButton" onclick="playerMove(2, 10)">BACK</button>
+        </div>
+        
+        <div class="buttonDiv">
+          Camera controls:<br>
+          <button class="directionButtonLeftMargin" onclick="rotatePoints(1, -2)">UP</button>
+          <br>
+          <button class="directionButton" onclick="rotatePoints(0, 2)">LEFT</button>
+          <button class="directionButtonLeftMargin" onclick="rotatePoints(0, -2)">RIGHT</button>
+          <br>
+          <button class="directionButtonLeftMargin" onclick="rotatePoints(1, 2)">DOWN</button>
+        </div>
+      </div>
     </div>
     
     <div id="footer">
