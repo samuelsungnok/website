@@ -33,27 +33,37 @@
       }
       
       .directionButton {
-        height: 50px;
+        height: 40px;
         width: 50px;
         font-size: 12px;
       }
       .directionButtonRightMargin {
-        height: 50px;
+        height: 40px;
         width: 50px;
         font-size: 12px;
         margin-right: 50px;
       }
       .directionButtonLeftMargin {
-        height: 50px;
+        height: 40px;
         width: 50px;
         font-size: 12px;
         margin-left: 50px;
       }
-      
       #fowardButton {
         font-size: 8px;
       }
-      
+
+      @media (max-width: 450px) {
+        #buttonDivMaster {
+          display: flex;
+          flex-direction: column;
+          padding-right: 10px;
+        }
+        .buttonDiv {
+          width: 100%;
+          margin-right: 0px;
+        }
+      }
     </style>
   </head>
 
