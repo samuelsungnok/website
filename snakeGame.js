@@ -108,6 +108,7 @@ function gameLoop() {
 
 
 function start(difficulty) {
+  stop();
   direction = -1;
   
   // resetting all the variables
@@ -134,11 +135,12 @@ function start(difficulty) {
   }
 }
 
-// all this does is stop the player if the died
 function stop() {
   playerDied = true;
-  clearInterval(ticker);
-  ticker = null;
+  if (ticker != null) {
+    clearInterval(ticker);
+    ticker = null;
+  }
 }
 
 
