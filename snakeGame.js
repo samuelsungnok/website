@@ -108,31 +108,29 @@ function gameLoop() {
 
 
 function start(difficulty) {
-  if (playerDied) {
-    direction = -1;
-    
-    // resetting all the variables
-    snakeSegmentsX = [2, 3];
-    snakeSegmentsY = [10, 10];
-    appleX = 10;
-    appleY = 10;
-    arrayLength = 2;
-    
-    
-    shapeDrawer.clearRect(0,0,500,500);
-    drawSnake();
+  direction = -1;
+  
+  // resetting all the variables
+  snakeSegmentsX = [2, 3];
+  snakeSegmentsY = [10, 10];
+  appleX = 10;
+  appleY = 10;
+  arrayLength = 2;
+  
+  
+  shapeDrawer.clearRect(0,0,500,500);
+  drawSnake();
 
-    playerDied = false;
-    
-    if (difficulty == 1) {
-      document.getElementById("scoreboard").innerText = ("Difficulty: Normal, Length: " + arrayLength);
-      difficultyHard = false;
-      ticker = setInterval(gameLoop, 125);
-    } if (difficulty == 2) {
-      document.getElementById("scoreboard").innerText = ("Difficulty: Hard, Length: " + arrayLength);
-      difficultyHard = true;
-      ticker = setInterval(gameLoop, 75);
-    }
+  playerDied = false;
+  
+  if (difficulty == 1) {
+    document.getElementById("scoreboard").innerText = ("Difficulty: Normal, Length: " + arrayLength);
+    difficultyHard = false;
+    ticker = setInterval(gameLoop, 125);
+  } if (difficulty == 2) {
+    document.getElementById("scoreboard").innerText = ("Difficulty: Hard, Length: " + arrayLength);
+    difficultyHard = true;
+    ticker = setInterval(gameLoop, 75);
   }
 }
 
