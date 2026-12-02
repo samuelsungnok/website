@@ -5,16 +5,40 @@
     <title>Samuel's website</title>
     <link rel="icon" type="image/png" href="websiteIcon.png">
     <link rel="stylesheet" href="HeaderAndNavBarStyling.css">
-    <meta name="viewport" content="width=device-width, initial-scale=0.7">
+    <meta name="viewport" content="width=device-width, initial-scale=0.5">
     
     <style> 
       #mainBody {
-        display: flex;
-        flex-direction: row;
         margin: 5px;
         border-style: solid;
         padding: 10px;
       }
+      #gameDisplay {
+        max-width: 100%;
+        height: auto;
+      }
+      button {
+        height: 30px;
+        width: 70px;
+      }
+      
+      #controlDivRed {
+        border: solid;
+        border-color: red;
+        margin-bottom: 10px;
+        margin-top: 10px;
+        padding: 10px;
+        width: 380px;
+      }
+      #controlDivBlue {
+        border: solid;
+        border-color: blue; 
+        margin-bottom: 10px;
+        margin-top: 10px;
+        padding: 10px;
+        width: 380px;
+      }
+
     </style>
   </head>
 
@@ -33,25 +57,33 @@
     </nav>
       
     <div id="mainBody">
-      <div id="rightSection">
-        <canvas id="physicsSim" width="500" height="500" style="background-color: #f0f0f0;"></canvas>
-        <br>
-        <button onclick="startSimulation()">Start</button>
-        <button onclick="reset()">Reset</button>
-        <br>
-        Red Circle: (x velocity) (y velocity) (mass)
-        <br>
-        <input type="range" min="0" max="30" value="19" class="slider" id="velocitySelector1x">
-        <input type="range" min="0" max="30" value="15" class="slider" id="velocitySelector1y">
-        <input type="range" min="1" max="20" value="5" class="slider" id="massSelector1">
-        <br>
-        Blue Circle: (direction) (velocity) (mass)
-        <br>
-        <input type="range" min="0" max="30" value="11" class="slider" id="velocitySelector2x">
-        <input type="range" min="0" max="30" value="15" class="slider" id="velocitySelector2y">
-        <input type="range" min="1" max="20" value="5" class="slider" id="massSelector2">
-      </div>
+      <p>Directions: Click or tap the canvas to place the circles. Use the sliders to change the velocity and mass of the circles.
+        Once ready, hit start to start the simulation. The reset button clears the screen and resets the simulation.</p>
+      <canvas id="physicsSim" width="400" height="400" style="background-color: #f0f0f0;"></canvas>
       <br>
+      <button onclick="startSimulation()">Start</button>
+      <button onclick="reset()">Reset</button>
+
+      <div id="controlDivRed">
+        Red Circle:
+        <br>
+        x velocity: <input type="range" min="0" max="30" value="19" class="slider" id="velocitySelector1x">
+        <br>
+        y velocity: <input type="range" min="0" max="30" value="15" class="slider" id="velocitySelector1y">
+        <br>
+        mass: <input type="range" min="1" max="20" value="5" class="slider" id="massSelector1">
+      </div>
+
+      <div id="controlDivBlue">
+        Blue Circle:
+        <br>
+        x velocity: <input type="range" min="0" max="30" value="11" class="slider" id="velocitySelector2x">
+        <br>
+        y velocity: <input type="range" min="0" max="30" value="15" class="slider" id="velocitySelector2y">
+        <br>
+        mass: <input type="range" min="1" max="20" value="5" class="slider" id="massSelector2">
+      </div>
+
     </div>
     
     <div id="footer">
