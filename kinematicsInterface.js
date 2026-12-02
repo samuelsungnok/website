@@ -55,6 +55,13 @@ function placeObjects(canvas, event) {
   let x = Math.floor(event.clientX - rect.left);
   let y = Math.floor(event.clientY - rect.top);
 
+  // the scaling factor shows us how much we need to enlarge the coordinates, to match the 500 by 500 coordinates used by the shape drawer
+  // since the canvas may not be 500x500 when displayed
+  let scalingFactor = 500 / rect.width;
+  
+  x = Math.floor(x * scalingFactor);
+  y = Math.floor(y * scalingFactor);
+
   if (circle1.onScreen && circle2.onScreen) {
     console.log("all circles have been placed");
   } else if (circle1.onScreen == false) {
