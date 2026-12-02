@@ -127,11 +127,11 @@ function start(difficulty) {
     if (difficulty == 1) {
       document.getElementById("scoreboard").innerText = ("Difficulty: Normal, Length: " + arrayLength);
       difficultyHard = false;
-      ticker = setInterval(gameLoop, 75);
+      ticker = setInterval(gameLoop, 125);
     } if (difficulty == 2) {
       document.getElementById("scoreboard").innerText = ("Difficulty: Hard, Length: " + arrayLength);
       difficultyHard = true;
-      ticker = setInterval(gameLoop, 50);
+      ticker = setInterval(gameLoop, 75);
     }
   }
 }
